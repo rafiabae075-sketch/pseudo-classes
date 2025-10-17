@@ -1,0 +1,28 @@
+    /* :hover */
+    a:hover {
+      color: red;
+      text-decoration: underline;
+    }
+
+    /* :visited */
+    a:visited {
+      color: purple;
+    }
+
+    /* :focus */
+    input:focus {
+      border: 2px solid blue;
+      outline: none;
+    }
+
+    /* :first-child */
+    p:first-child {
+      font-weight: bold;
+      color: green;
+    }
+
+    /* :nth-child(2) */
+    li:nth-child(2) {
+      color: orange;
+      font-style: italic;
+    }
